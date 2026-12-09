@@ -1,0 +1,65 @@
+{
+ "n_sources": 100000,
+ "n_chunks": 189848,
+ "n_gen": [
+  28322,
+  8527,
+  2524,
+  1898
+ ],
+ "n_training_candidates": 231119,
+ "truth_violation_rate": 0.48756701093376137,
+ "truth_by_type": {
+  "license": 87994,
+  "pii": 7070,
+  "retention": 10041,
+  "benchmark": 18249,
+  "recursion": 2524,
+  "provenance": 7010
+ }
+}
+eps 0.0 {'B1_doc_only': (1.0, 0.5641), 'B2_primary_lineage': (1.0, 0.7793), 'ELC': (1.0, 1.0)}
+eps 0.001 {'B1_doc_only': (1.0, 0.5616), 'B2_primary_lineage': (1.0, 0.7763), 'ELC': (1.0, 0.9968)}
+eps 0.01 {'B1_doc_only': (1.0, 0.5433), 'B2_primary_lineage': (1.0, 0.749), 'ELC': (1.0, 0.9647)}
+eps 0.05 {'B1_doc_only': (1.0, 0.4635), 'B2_primary_lineage': (1.0, 0.6378), 'ELC': (1.0, 0.8269)}
+{
+ "0.0": {
+  "true_descendants": 1999,
+  "lineage_aware_discovery_rate": 1.0,
+  "lineage_aware_vector_entry_rate": 1.0,
+  "lineage_aware_query_ms": 54.96754199999998,
+  "source_only_discovery_rate": 0.0
+ },
+ "0.001": {
+  "true_descendants": 1999,
+  "lineage_aware_discovery_rate": 0.991495747873937,
+  "lineage_aware_vector_entry_rate": 0.987410071942446,
+  "lineage_aware_query_ms": 54.1137920000001,
+  "source_only_discovery_rate": 0.0
+ },
+ "0.01": {
+  "true_descendants": 1999,
+  "lineage_aware_discovery_rate": 0.9459729864932466,
+  "lineage_aware_vector_entry_rate": 0.9316546762589928,
+  "lineage_aware_query_ms": 54.014374999999944,
+  "source_only_discovery_rate": 0.0
+ },
+ "0.05": {
+  "true_descendants": 1999,
+  "lineage_aware_discovery_rate": 0.8259129564782391,
+  "lineage_aware_vector_entry_rate": 0.7661870503597122,
+  "lineage_aware_query_ms": 54.78120800000008,
+  "source_only_discovery_rate": 0.0
+ }
+}
+{
+ "n_sources": 100000,
+ "n_chunks": 190612,
+ "baseline_s": 2.563622624999999,
+ "with_elc_s": 2.498594291,
+ "phi_only_s": 0.012902084000000258,
+ "runtime_overhead": 0.005032754772165526,
+ "contract_bytes_per_asset": 13,
+ "lineage_bytes_per_edge": 16,
+ "storage_overhead_vs_chunk_plus_embedding": 0.0020258930712059456
+}

@@ -1,0 +1,827 @@
+[
+  {
+    "n_sources": 100000,
+    "n_chunks": 189848,
+    "n_gen": [
+      28322,
+      8527,
+      2524,
+      1898
+    ],
+    "n_training_candidates": 231119,
+    "truth_violation_rate": 0.48756701093376137,
+    "truth_by_type": {
+      "license": 87994,
+      "pii": 7070,
+      "retention": 10041,
+      "benchmark": 18249,
+      "recursion": 2524,
+      "provenance": 7010
+    },
+    "detection": {
+      "0.0": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.5641428393944234,
+          "f1": 0.7213444005060792,
+          "fnr": 0.43585716060557655,
+          "tp": 63571,
+          "fp": 0,
+          "fn": 49115,
+          "recall_by_type": {
+            "license": 0.590653908221015,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.6354868759932051,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.7792982269314733,
+          "f1": 0.8759613370440195,
+          "fnr": 0.22070177306852667,
+          "tp": 87816,
+          "fp": 0,
+          "fn": 24870,
+          "recall_by_type": {
+            "license": 0.7541082346523627,
+            "pii": 0.6606789250353606,
+            "retention": 0.6642764664874017,
+            "benchmark": 0.6725300016439257,
+            "recursion": 0.0,
+            "provenance": 0.6475035663338089
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fnr": 0.0,
+          "tp": 112686,
+          "fp": 0,
+          "fn": 0,
+          "recall_by_type": {
+            "license": 1.0,
+            "pii": 1.0,
+            "retention": 1.0,
+            "benchmark": 1.0,
+            "recursion": 1.0,
+            "provenance": 1.0
+          }
+        }
+      },
+      "0.001": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.5616225618089203,
+          "f1": 0.7192807987589005,
+          "fnr": 0.43837743819107966,
+          "tp": 63287,
+          "fp": 0,
+          "fn": 49399,
+          "recall_by_type": {
+            "license": 0.5878468986521809,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.6334593676365828,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.7763164900697513,
+          "f1": 0.8740745181499355,
+          "fnr": 0.22368350993024866,
+          "tp": 87480,
+          "fp": 0,
+          "fn": 25206,
+          "recall_by_type": {
+            "license": 0.7510398436257018,
+            "pii": 0.657991513437058,
+            "retention": 0.6613883079374564,
+            "benchmark": 0.6705572908104553,
+            "recursion": 0.0,
+            "provenance": 0.6460770328102711
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 0.9968496530181211,
+          "f1": 0.9984223414230925,
+          "fnr": 0.003150346981878882,
+          "tp": 112331,
+          "fp": 0,
+          "fn": 355,
+          "recall_by_type": {
+            "license": 0.9966361342818828,
+            "pii": 0.9949080622347949,
+            "retention": 0.9976097998207349,
+            "benchmark": 0.9973149213655543,
+            "recursion": 0.9976228209191759,
+            "provenance": 0.9975748930099857
+          }
+        }
+      },
+      "0.01": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.5432795555792201,
+          "f1": 0.704058514369832,
+          "fnr": 0.45672044442077986,
+          "tp": 61220,
+          "fp": 0,
+          "fn": 51466,
+          "recall_by_type": {
+            "license": 0.5684592131281678,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.6136774617787276,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.749046021688586,
+          "f1": 0.8565195110937477,
+          "fnr": 0.25095397831141397,
+          "tp": 84407,
+          "fp": 0,
+          "fn": 28279,
+          "recall_by_type": {
+            "license": 0.7239584517126167,
+            "pii": 0.6393210749646393,
+            "retention": 0.6411711980878398,
+            "benchmark": 0.6471587484245712,
+            "recursion": 0.0,
+            "provenance": 0.6261055634807418
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 0.9647249880198072,
+          "f1": 0.9820458271792301,
+          "fnr": 0.03527501198019278,
+          "tp": 108711,
+          "fp": 0,
+          "fn": 3975,
+          "recall_by_type": {
+            "license": 0.9625997227083665,
+            "pii": 0.9513437057991514,
+            "retention": 0.9631510805696644,
+            "benchmark": 0.9581346923119075,
+            "recursion": 0.9797939778129953,
+            "provenance": 0.9569186875891583
+          }
+        }
+      },
+      "0.05": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.4634648492270557,
+          "f1": 0.6333802270301737,
+          "fnr": 0.5365351507729443,
+          "tp": 52226,
+          "fp": 0,
+          "fn": 60460,
+          "recall_by_type": {
+            "license": 0.48511262131508964,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.5227135733464847,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.637798839252436,
+          "f1": 0.7788488109364586,
+          "fnr": 0.36220116074756403,
+          "tp": 71871,
+          "fp": 0,
+          "fn": 40815,
+          "recall_by_type": {
+            "license": 0.6155987908266473,
+            "pii": 0.5469589816124469,
+            "retention": 0.549546857882681,
+            "benchmark": 0.5514822730012603,
+            "recursion": 0.0,
+            "provenance": 0.5332382310984308
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 0.8269261487673712,
+          "f1": 0.9052649986156245,
+          "fnr": 0.17307385123262875,
+          "tp": 93183,
+          "fp": 0,
+          "fn": 19503,
+          "recall_by_type": {
+            "license": 0.8207605063981636,
+            "pii": 0.7957567185289958,
+            "retention": 0.8070909271984862,
+            "benchmark": 0.8078798838292509,
+            "recursion": 0.9100633914421553,
+            "provenance": 0.7915834522111269
+          }
+        }
+      }
+    },
+    "revocation": {
+      "0.0": {
+        "true_descendants": 1999,
+        "lineage_aware_discovery_rate": 1.0,
+        "lineage_aware_vector_entry_rate": 1.0,
+        "lineage_aware_query_ms": 54.96754199999998,
+        "source_only_discovery_rate": 0.0
+      },
+      "0.001": {
+        "true_descendants": 1999,
+        "lineage_aware_discovery_rate": 0.991495747873937,
+        "lineage_aware_vector_entry_rate": 0.987410071942446,
+        "lineage_aware_query_ms": 54.1137920000001,
+        "source_only_discovery_rate": 0.0
+      },
+      "0.01": {
+        "true_descendants": 1999,
+        "lineage_aware_discovery_rate": 0.9459729864932466,
+        "lineage_aware_vector_entry_rate": 0.9316546762589928,
+        "lineage_aware_query_ms": 54.014374999999944,
+        "source_only_discovery_rate": 0.0
+      },
+      "0.05": {
+        "true_descendants": 1999,
+        "lineage_aware_discovery_rate": 0.8259129564782391,
+        "lineage_aware_vector_entry_rate": 0.7661870503597122,
+        "lineage_aware_query_ms": 54.78120800000008,
+        "source_only_discovery_rate": 0.0
+      }
+    },
+    "overhead": {
+      "n_sources": 100000,
+      "n_chunks": 190612,
+      "baseline_s": 2.563622624999999,
+      "with_elc_s": 2.498594291,
+      "phi_only_s": 0.012902084000000258,
+      "runtime_overhead": 0.005032754772165526,
+      "contract_bytes_per_asset": 13,
+      "lineage_bytes_per_edge": 16,
+      "storage_overhead_vs_chunk_plus_embedding": 0.0020258930712059456
+    }
+  },
+  {
+    "n_sources": 100000,
+    "n_chunks": 189861,
+    "n_gen": [
+      28536,
+      8406,
+      2471,
+      1898
+    ],
+    "n_training_candidates": 231172,
+    "truth_violation_rate": 0.5068996245220009,
+    "truth_by_type": {
+      "license": 93149,
+      "pii": 6934,
+      "retention": 10662,
+      "benchmark": 18444,
+      "recursion": 2471,
+      "provenance": 7206
+    },
+    "detection": {
+      "0.0": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.5922291156416143,
+          "f1": 0.743899367024156,
+          "fnr": 0.4077708843583857,
+          "tp": 69398,
+          "fp": 0,
+          "fn": 47783,
+          "recall_by_type": {
+            "license": 0.6221752246400928,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.6204185643027543,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.7883018578097132,
+          "f1": 0.8816205769368424,
+          "fnr": 0.21169814219028682,
+          "tp": 92374,
+          "fp": 0,
+          "fn": 24807,
+          "recall_by_type": {
+            "license": 0.7663743035351963,
+            "pii": 0.6508508797231035,
+            "retention": 0.6552241605702495,
+            "benchmark": 0.6579917588375623,
+            "recursion": 0.0,
+            "provenance": 0.6422425756314183
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fnr": 0.0,
+          "tp": 117181,
+          "fp": 0,
+          "fn": 0,
+          "recall_by_type": {
+            "license": 1.0,
+            "pii": 1.0,
+            "retention": 1.0,
+            "benchmark": 1.0,
+            "recursion": 1.0,
+            "provenance": 1.0
+          }
+        }
+      },
+      "0.001": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.5900359273261023,
+          "f1": 0.7421667865308443,
+          "fnr": 0.4099640726738977,
+          "tp": 69141,
+          "fp": 0,
+          "fn": 48040,
+          "recall_by_type": {
+            "license": 0.6199422430729262,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.6177618737800911,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.7853406268934383,
+          "f1": 0.879765592137968,
+          "fnr": 0.2146593731065617,
+          "tp": 92027,
+          "fp": 0,
+          "fn": 25154,
+          "recall_by_type": {
+            "license": 0.7637977863423118,
+            "pii": 0.6489760599942314,
+            "retention": 0.6516601012943163,
+            "benchmark": 0.6549555410973759,
+            "recursion": 0.0,
+            "provenance": 0.6383569247849015
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 0.9963901997764143,
+          "f1": 0.9981918363334031,
+          "fnr": 0.003609800223585702,
+          "tp": 116758,
+          "fp": 0,
+          "fn": 423,
+          "recall_by_type": {
+            "license": 0.9960815467691548,
+            "pii": 0.9949524084222671,
+            "retention": 0.9972800600262615,
+            "benchmark": 0.9957709824333116,
+            "recursion": 0.9979765277215702,
+            "provenance": 0.9900083263946711
+          }
+        }
+      },
+      "0.01": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.5697340012459358,
+          "f1": 0.7258987838623921,
+          "fnr": 0.43026599875406424,
+          "tp": 66762,
+          "fp": 0,
+          "fn": 50419,
+          "recall_by_type": {
+            "license": 0.5983317051176072,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.597918022121015,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.7588772923938181,
+          "f1": 0.8629110122412145,
+          "fnr": 0.24112270760618193,
+          "tp": 88926,
+          "fp": 0,
+          "fn": 28255,
+          "recall_by_type": {
+            "license": 0.7384190919923993,
+            "pii": 0.6334006345543698,
+            "retention": 0.6304633277058713,
+            "benchmark": 0.6323465625677727,
+            "recursion": 0.0,
+            "provenance": 0.6197613100194282
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 0.9653868801256177,
+          "f1": 0.9823886481463792,
+          "fnr": 0.034613119874382314,
+          "tp": 113125,
+          "fp": 0,
+          "fn": 4056,
+          "recall_by_type": {
+            "license": 0.9642830304136384,
+            "pii": 0.9586097490625901,
+            "retention": 0.9551678859501032,
+            "benchmark": 0.9593363695510735,
+            "recursion": 0.9805746661270741,
+            "provenance": 0.9618373577574244
+          }
+        }
+      },
+      "0.05": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.48413992029424563,
+          "f1": 0.6524181631045408,
+          "fnr": 0.5158600797057544,
+          "tp": 56732,
+          "fp": 0,
+          "fn": 60449,
+          "recall_by_type": {
+            "license": 0.5083897841093302,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.5083495987855129,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.6502590010325906,
+          "f1": 0.7880690250751116,
+          "fnr": 0.3497409989674094,
+          "tp": 76198,
+          "fp": 0,
+          "fn": 40983,
+          "recall_by_type": {
+            "license": 0.6325886482946677,
+            "pii": 0.5462936256129218,
+            "retention": 0.5386419058338023,
+            "benchmark": 0.5406636304489265,
+            "recursion": 0.0,
+            "provenance": 0.5212323064113239
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 0.8322338945733523,
+          "f1": 0.9084363050353278,
+          "fnr": 0.16776610542664772,
+          "tp": 97522,
+          "fp": 0,
+          "fn": 19659,
+          "recall_by_type": {
+            "license": 0.8253765472522517,
+            "pii": 0.8089126045572541,
+            "retention": 0.8081973363346464,
+            "benchmark": 0.798687920190848,
+            "recursion": 0.905706191825172,
+            "provenance": 0.8048848182070497
+          }
+        }
+      }
+    },
+    "revocation": {
+      "0.0": {
+        "true_descendants": 1723,
+        "lineage_aware_discovery_rate": 1.0,
+        "lineage_aware_vector_entry_rate": 1.0,
+        "lineage_aware_query_ms": 59.977667000001844,
+        "source_only_discovery_rate": 0.0
+      },
+      "0.001": {
+        "true_descendants": 1723,
+        "lineage_aware_discovery_rate": 0.9982588508415554,
+        "lineage_aware_vector_entry_rate": 0.9978768577494692,
+        "lineage_aware_query_ms": 58.86041600000169,
+        "source_only_discovery_rate": 0.0
+      },
+      "0.01": {
+        "true_descendants": 1723,
+        "lineage_aware_discovery_rate": 0.9576320371445154,
+        "lineage_aware_vector_entry_rate": 0.9426751592356688,
+        "lineage_aware_query_ms": 57.41108299999809,
+        "source_only_discovery_rate": 0.0
+      },
+      "0.05": {
+        "true_descendants": 1723,
+        "lineage_aware_discovery_rate": 0.820081253627394,
+        "lineage_aware_vector_entry_rate": 0.7664543524416136,
+        "lineage_aware_query_ms": 57.834207999999165,
+        "source_only_discovery_rate": 0.0
+      }
+    },
+    "overhead": {
+      "n_sources": 100000,
+      "n_chunks": 189235,
+      "baseline_s": 2.471131999999997,
+      "with_elc_s": 2.524967709000002,
+      "phi_only_s": 0.012291791999999191,
+      "runtime_overhead": 0.004974154355169697,
+      "contract_bytes_per_asset": 13,
+      "lineage_bytes_per_edge": 16,
+      "storage_overhead_vs_chunk_plus_embedding": 0.0020258930712059456
+    }
+  },
+  {
+    "n_sources": 100000,
+    "n_chunks": 189665,
+    "n_gen": [
+      28178,
+      8468,
+      2477,
+      1896
+    ],
+    "n_training_candidates": 230684,
+    "truth_violation_rate": 0.4879878968632415,
+    "truth_by_type": {
+      "license": 87452,
+      "pii": 6859,
+      "retention": 10564,
+      "benchmark": 18080,
+      "recursion": 2477,
+      "provenance": 7304
+    },
+    "detection": {
+      "0.0": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.5621518863650496,
+          "f1": 0.7197147617612438,
+          "fnr": 0.43784811363495035,
+          "tp": 63282,
+          "fp": 0,
+          "fn": 49289,
+          "recall_by_type": {
+            "license": 0.5930796322554087,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.6314159292035398,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.7809649021506427,
+          "f1": 0.8770132428860016,
+          "fnr": 0.21903509784935726,
+          "tp": 87914,
+          "fp": 0,
+          "fn": 24657,
+          "recall_by_type": {
+            "license": 0.7575813017426702,
+            "pii": 0.6636535938183409,
+            "retention": 0.6515524422567209,
+            "benchmark": 0.6644358407079646,
+            "recursion": 0.0,
+            "provenance": 0.6542990142387732
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fnr": 0.0,
+          "tp": 112571,
+          "fp": 0,
+          "fn": 0,
+          "recall_by_type": {
+            "license": 1.0,
+            "pii": 1.0,
+            "retention": 1.0,
+            "benchmark": 1.0,
+            "recursion": 1.0,
+            "provenance": 1.0
+          }
+        }
+      },
+      "0.001": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.5602242140515763,
+          "f1": 0.718132956797012,
+          "fnr": 0.4397757859484237,
+          "tp": 63065,
+          "fp": 0,
+          "fn": 49506,
+          "recall_by_type": {
+            "license": 0.5909756209120431,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.6295907079646018,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.7776159046290786,
+          "f1": 0.8748975553201271,
+          "fnr": 0.2223840953709214,
+          "tp": 87537,
+          "fp": 0,
+          "fn": 25034,
+          "recall_by_type": {
+            "license": 0.7542766317522756,
+            "pii": 0.6605919230208486,
+            "retention": 0.6484286255206361,
+            "benchmark": 0.6614491150442477,
+            "recursion": 0.0,
+            "provenance": 0.6511500547645126
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 0.9960558225475478,
+          "f1": 0.9980240144549574,
+          "fnr": 0.0039441774524522355,
+          "tp": 112127,
+          "fp": 0,
+          "fn": 444,
+          "recall_by_type": {
+            "license": 0.9958491515345561,
+            "pii": 0.996792535355008,
+            "retention": 0.9952669443392654,
+            "benchmark": 0.9950774336283186,
+            "recursion": 0.9975777149777957,
+            "provenance": 0.9975355969331873
+          }
+        }
+      },
+      "0.01": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.5398992635758766,
+          "f1": 0.7012137434524771,
+          "fnr": 0.4601007364241234,
+          "tp": 60777,
+          "fp": 0,
+          "fn": 51794,
+          "recall_by_type": {
+            "license": 0.5691579380688835,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.6085730088495576,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.7508949907169697,
+          "f1": 0.8577270421106038,
+          "fnr": 0.24910500928303025,
+          "tp": 84529,
+          "fp": 0,
+          "fn": 28042,
+          "recall_by_type": {
+            "license": 0.7272560947719892,
+            "pii": 0.6387228458959032,
+            "retention": 0.6279818250662628,
+            "benchmark": 0.6419247787610619,
+            "recursion": 0.0,
+            "provenance": 0.6326670317634173
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 0.9632498600882998,
+          "f1": 0.9812809664939707,
+          "fnr": 0.036750139911700175,
+          "tp": 108434,
+          "fp": 0,
+          "fn": 4137,
+          "recall_by_type": {
+            "license": 0.9611901385903124,
+            "pii": 0.962385187345094,
+            "retention": 0.9580651268458917,
+            "benchmark": 0.9574115044247787,
+            "recursion": 0.9741622930964877,
+            "provenance": 0.9602957283680176
+          }
+        }
+      },
+      "0.05": {
+        "B1_doc_only": {
+          "precision": 1.0,
+          "recall": 0.460891348571124,
+          "f1": 0.6309727948240845,
+          "fnr": 0.539108651428876,
+          "tp": 51883,
+          "fp": 0,
+          "fn": 60688,
+          "recall_by_type": {
+            "license": 0.48547774779307507,
+            "pii": 0.0,
+            "retention": 0.0,
+            "benchmark": 0.5214048672566372,
+            "recursion": 0.0,
+            "provenance": 0.0
+          }
+        },
+        "B2_primary_lineage": {
+          "precision": 1.0,
+          "recall": 0.6421991454282187,
+          "f1": 0.7821209105071837,
+          "fnr": 0.35780085457178135,
+          "tp": 72293,
+          "fp": 0,
+          "fn": 40278,
+          "recall_by_type": {
+            "license": 0.6223985729314366,
+            "pii": 0.5483306604461292,
+            "retention": 0.5399469897765998,
+            "benchmark": 0.5513827433628319,
+            "recursion": 0.0,
+            "provenance": 0.529709748083242
+          }
+        },
+        "ELC": {
+          "precision": 1.0,
+          "recall": 0.8286148297518899,
+          "f1": 0.9062759595625921,
+          "fnr": 0.17138517024811006,
+          "tp": 93278,
+          "fp": 0,
+          "fn": 19293,
+          "recall_by_type": {
+            "license": 0.8214449069203678,
+            "pii": 0.8117801428779705,
+            "retention": 0.8108670957970465,
+            "benchmark": 0.7978982300884956,
+            "recursion": 0.9039160274525636,
+            "provenance": 0.7905257393209201
+          }
+        }
+      }
+    },
+    "revocation": {
+      "0.0": {
+        "true_descendants": 1834,
+        "lineage_aware_discovery_rate": 1.0,
+        "lineage_aware_vector_entry_rate": 1.0,
+        "lineage_aware_query_ms": 54.28833300000235,
+        "source_only_discovery_rate": 0.0
+      },
+      "0.001": {
+        "true_descendants": 1834,
+        "lineage_aware_discovery_rate": 0.9869138495092693,
+        "lineage_aware_vector_entry_rate": 0.9844961240310077,
+        "lineage_aware_query_ms": 53.47583300000025,
+        "source_only_discovery_rate": 0.0
+      },
+      "0.01": {
+        "true_descendants": 1834,
+        "lineage_aware_discovery_rate": 0.9661941112322792,
+        "lineage_aware_vector_entry_rate": 0.9534883720930233,
+        "lineage_aware_query_ms": 53.42004199999906,
+        "source_only_discovery_rate": 0.0
+      },
+      "0.05": {
+        "true_descendants": 1834,
+        "lineage_aware_discovery_rate": 0.826608505997819,
+        "lineage_aware_vector_entry_rate": 0.7771317829457365,
+        "lineage_aware_query_ms": 53.33683400000666,
+        "source_only_discovery_rate": 0.0
+      }
+    },
+    "overhead": {
+      "n_sources": 100000,
+      "n_chunks": 190293,
+      "baseline_s": 2.5014354999999995,
+      "with_elc_s": 2.543684583000001,
+      "phi_only_s": 0.012731250000001637,
+      "runtime_overhead": 0.005089577564563083,
+      "contract_bytes_per_asset": 13,
+      "lineage_bytes_per_edge": 16,
+      "storage_overhead_vs_chunk_plus_embedding": 0.0020258930712059456
+    }
+  }
+]

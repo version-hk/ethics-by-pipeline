@@ -1,0 +1,16 @@
+s=0.00 latest   NLL=2.596±0.016 rareErr=0.109 SRE=0.000 depth=0.0
+s=0.10 latest   NLL=2.592±0.018 rareErr=0.166 SRE=0.100 depth=20.0
+s=0.10 uniform  NLL=2.595±0.017 rareErr=0.144 SRE=0.078 depth=18.3
+s=0.10 srb      NLL=2.598±0.016 rareErr=0.147 SRE=0.018 depth=1.0
+s=0.25 latest   NLL=2.596±0.014 rareErr=0.233 SRE=0.250 depth=20.0
+s=0.25 uniform  NLL=2.592±0.012 rareErr=0.206 SRE=0.195 depth=20.0
+s=0.25 srb      NLL=2.598±0.015 rareErr=0.209 SRE=0.045 depth=1.0
+s=0.50 latest   NLL=2.611±0.022 rareErr=0.157 SRE=0.500 depth=20.0
+s=0.50 uniform  NLL=2.597±0.013 rareErr=0.169 SRE=0.391 depth=20.0
+s=0.50 srb      NLL=2.601±0.016 rareErr=0.193 SRE=0.091 depth=1.0
+s=0.75 latest   NLL=2.639±0.025 rareErr=0.200 SRE=0.750 depth=20.0
+s=0.75 uniform  NLL=2.606±0.010 rareErr=0.200 SRE=0.594 depth=20.0
+s=0.75 srb      NLL=2.618±0.040 rareErr=0.299 SRE=0.136 depth=1.0
+s=0.90 latest   NLL=2.734±0.048 rareErr=0.561 SRE=0.900 depth=20.0
+s=0.90 uniform  NLL=2.632±0.031 rareErr=0.292 SRE=0.718 depth=20.0
+s=0.90 srb      NLL=2.617±0.025 rareErr=0.235 SRE=0.164 depth=1.0
